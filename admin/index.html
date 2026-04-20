@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academy Admin | Ink 'n' Arc</title>
+    <link rel="icon" type="image/jpeg" href="/ink and arc .jpeg">
+    <link rel="stylesheet" href="/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="/components.js" defer></script>
+    <style>
+        #admin-lock {
+            position: fixed;
+            inset: 0;
+            background: var(--bg-light);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .lock-card {
+            padding: 60px;
+            border-radius: 32px;
+            background: white;
+            box-shadow: 0 40px 80px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+        }
+
+        .lock-card input {
+            width: 100%;
+            padding: 16px;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+            margin: 24px 0;
+            font-size: 16px;
+            text-align: center;
+        }
+
+        .admin-page {
+            padding: 140px 24px 80px;
+            min-height: 100vh;
+        }
+
+        .admin-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+        .admin-table-wrapper {
+            overflow-x: auto;
+            border-radius: 24px;
+            box-shadow: 0 40px 80px rgba(0, 0, 0, 0.05);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th,
+        td {
+            padding: 20px;
+            text-align: left;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        th {
+            background: #fdf9f0;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 12px;
+            letter-spacing: 1px;
+            color: var(--text-main);
+        }
+
+        .status-pill {
+            padding: 6px 12px;
+            border-radius: 100px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .status-pending {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .status-accepted {
+            background: #d1fae5;
+            color: #065f46;
+        }
+
+        .status-rejected {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+
+        .actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        .btn-sm {
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-accept {
+            background: #10b981;
+            color: white;
+        }
+
+        .btn-reject {
+            background: #ef4444;
+            color: white;
+        }
+    </style>
+</head>
+
+<body class="light-theme">
+    <!-- Password Lock -->
+    <div id="admin-lock">
+        <div class="lock-card liquid-glass">
+            <h2>Admin Login</h2>
+            <p>Please enter the access key</p>
+            <input type="password" id="admin-pass" placeholder="Password">
+            <button class="btn-primary-gold" onclick="checkPass()">Unlock Dashboard</button>
+        </div>
+    </div>
+
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <academy-header></academy-header>
+
+    <main class="admin-page container">
+        <div class="admin-header">
+            <div>
+                <h1 style="font-family: var(--font-serif);">Hi Kaashvi,</h1>
+                <p style="color: var(--text-muted);">Welcome to your application dashboard.</p>
+            </div>
+            <div id="stats" style="display: flex; gap: 24px;"></div>
+        </div>
+
+        <div class="admin-table-wrapper liquid-glass">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Student</th>
+                        <th>Interest</th>
+                        <th>Genre</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="applications-table"></tbody>
+            </table>
+        </div>
+    </main>
+
+    <academy-footer></academy-footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="/script.js"></script>
+    <script>
+        AOS.init({ once: true });
+
+        // Password Logic
+        function checkPass() {
+            const pass = document.getElementById('admin-pass').value;
+            if (pass === 'Kaashvi@123#') {
+                document.getElementById('admin-lock').style.display = 'none';
+                loadApplications();
+            } else {
+                alert('Access Denied: Incorrect Password');
+            }
+        }
+
+        // Supabase Configuration
+        const SUPABASE_URL = 'https://yjocgelojlzrnnsotvgj.supabase.co';
+        const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inlqb2NnZWxvamx6cm5uc290dmdqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzYxNTQ1NjYsImV4cCI6MjA5MTczMDU2Nn0.OkJpTyweZAqWwGF3mNGqAHgiPgP0K77udiccPvzKVGw';
+        const db = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+        async function loadApplications() {
+            const { data, error } = await db
+                .from('applications')
+                .select('*')
+                .order('created_at', { ascending: false });
+
+            if (error) return;
+
+            const tbody = document.getElementById('applications-table');
+            tbody.innerHTML = '';
+
+            data.forEach(app => {
+                const row = document.createElement('tr');
+                const date = new Date(app.created_at).toLocaleDateString();
+
+                row.innerHTML = `
+                    <td style="font-size: 14px; color: var(--text-muted);">${date}</td>
+                    <td>
+                        <div style="font-weight: 700;">${app.name}</div>
+                        <div style="font-size: 12px; color: var(--text-muted);">${app.email}</div>
+                        <div style="font-size: 12px; color: var(--accent-gold);">${app.whatsapp}</div>
+                    </td>
+                    <td style="font-size: 14px; max-width: 200px;">${app.looking_forward}</td>
+                    <td><span style="font-size: 14px;">${app.genre}</span></td>
+                    <td><span class="status-pill status-${app.status}">${app.status}</span></td>
+                    <td>
+                        <div class="actions">
+                            <button class="btn-sm btn-accept" onclick="updateStatus('${app.id}', 'accepted')">Accept</button>
+                            <button class="btn-sm btn-reject" onclick="updateStatus('${app.id}', 'rejected')">Reject</button>
+                        </div>
+                    </td>
+                `;
+                tbody.appendChild(row);
+            });
+
+            const total = data.length;
+            const accepted = data.filter(a => a.status === 'accepted').length;
+            document.getElementById('stats').innerHTML = `
+                <div class="stat-item"><b>${total}</b> Total</div>
+                <div class="stat-item"><b>${accepted}</b> Accepted</div>
+            `;
+        }
+
+        async function updateStatus(id, newStatus) {
+            const { error } = await db.from('applications').update({ status: newStatus }).eq('id', id);
+            if (!error) loadApplications();
+        }
+    </script>
+</body>
+
+</html>

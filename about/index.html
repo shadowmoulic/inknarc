@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Ink 'n' Arc</title>
+    <link rel="icon" type="image/jpeg" href="/ink and arc .jpeg">
+    <link rel="stylesheet" href="/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="/components.js" defer></script>
+</head>
+
+<body class="light-theme">
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <academy-header></academy-header>
+
+    <main class="about-page">
+        <section class="about-hero">
+            <div class="container">
+                <h1 data-aos="fade-up">Making Authorship Accessible</h1>
+                <p class="lead-text" data-aos="fade-up" data-aos-delay="100">INK 'N' ARC was created with a simple idea:
+                    to make authorship accessible at a young age. Through structured guidance and mentorship, we help
+                    students turn thoughts into finished books.</p>
+            </div>
+        </section>
+
+        <!-- Founders Section -->
+        <section class="founders-section">
+            <div class="container">
+                <h2 class="section-tag" data-aos="fade-up">Meet Our Founders</h2>
+
+                <div class="founders-grid">
+                    <!-- Rajveer -->
+                    <div class="founder-card" data-aos="fade-up">
+                        <div class="founder-img-wrapper">
+                            <img src="/rajveer ceo liquivest.jpeg" alt="Rajveer Ranjan">
+                        </div>
+                        <div class="founder-info">
+                            <h3>RAJVEER RANJAN</h3>
+                            <p class="founder-quote">"Leave the world softer than you found it and a little more joyful,
+                                a little more hopeful."</p>
+                            <p class="founder-bio">A driven teenager quietly turning vision into ventures. More inclined
+                                toward building than merely imagining. Rajveer here, with a curious mind, restless
+                                ideas, and unconventional dreams.</p>
+                        </div>
+                    </div>
+
+                    <!-- Kaashvi -->
+                    <div class="founder-card inverted" data-aos="fade-up">
+                        <div class="founder-info">
+                            <h3>KAASHVI BHARTIYA</h3>
+                            <p class="founder-quote">"We know what it’s like to start small, and still choose to be
+                                seen."</p>
+                            <p class="founder-bio">Helping build creators, thinkers, and young voices who are ready to
+                                put their ideas into the world. A place where your story can find its ground.</p>
+                        </div>
+                        <div class="founder-img-wrapper">
+                            <img src="/kaashvi cmo liquivest.jpeg" alt="Kaashvi Bhartiya">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="manifesto-pill liquid-glass" data-aos="zoom-in">
+                    <p>~ We understand the hesitation that comes with starting. We built this to make it easier to
+                        begin.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <academy-footer></academy-footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="/script.js"></script>
+    <script>
+        AOS.init({ once: true });
+    </script>
+</body>
+
+</html>

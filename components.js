@@ -1,0 +1,78 @@
+class AcademyHeader extends HTMLElement {
+    connectedCallback() {
+        this.innerHTML = `
+        <nav class="navbar">
+            <div class="nav-content liquid-glass">
+                <div class="brand">
+                    <a href="/" style="display: flex; align-items: center; text-decoration: none; color: inherit;">
+                        <img src="/ink and arc .jpeg" alt="Ink n Arc Logo" class="nav-logo">
+                        <span>Ink n Arc</span>
+                    </a>
+                </div>
+                <div class="nav-links">
+                    <a href="/#vision" class="nav-link">Vision</a>
+                    <a href="/#programme" class="nav-link">Programme</a>
+                    <a href="/about" class="nav-link">About</a>
+                </div>
+                <div class="nav-actions">
+                    <button class="btn-login">Log In</button>
+                    <a href="/onboarding" class="btn-enroll liquid-glass">Enroll Now</a>
+                    <button class="mobile-toggle"><i data-lucide="menu"></i></button>
+                </div>
+            </div>
+            <div class="mobile-menu-drawer liquid-glass">
+                <button class="menu-close"><i data-lucide="x"></i></button>
+                <div class="mobile-links">
+                    <a href="/" class="mobile-link">Home</a>
+                    <a href="/#vision" class="mobile-link">Vision</a>
+                    <a href="/#programme" class="mobile-link">Programme</a>
+                    <a href="/about" class="mobile-link">About Founders</a>
+                    <a href="/onboarding" class="mobile-link accent">Enroll Now</a>
+                </div>
+            </div>
+        </nav>
+        `;
+        // Re-initialize icons
+        if (window.lucide) window.lucide.createIcons();
+    }
+}
+
+class AcademyFooter extends HTMLElement {
+    connectedCallback() {
+        this.innerHTML = `
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <div class="brand">Ink n Arc</div>
+                        <p>The premier writing academy for young authors. Built by students, for students.</p>
+                        <div class="social-links" style="margin-top: 24px; display: flex; gap: 16px;">
+                            <a href="#" class="social-pill">Instagram</a>
+                            <a href="#" class="social-pill">LinkedIn</a>
+                        </div>
+                    </div>
+                    <div class="footer-links-group">
+                        <div class="f-col">
+                            <h5>Explore</h5>
+                            <a href="/about">About Us</a>
+                            <a href="/onboarding">Join Cohort</a>
+                            <a href="/#lectures">Founders</a>
+                        </div>
+                        <div class="f-col">
+                            <h5>Legal</h5>
+                            <a href="/privacy">Privacy Policy</a>
+                            <a href="/terms">Terms & Conditions</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Ink n Arc. All Rights Reserved. Crafted with Ink and Ambition.</p>
+                </div>
+            </div>
+        </footer>
+        `;
+    }
+}
+
+customElements.define('academy-header', AcademyHeader);
+customElements.define('academy-footer', AcademyFooter);

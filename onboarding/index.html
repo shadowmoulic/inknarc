@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply for Cohort One | Ink 'n' Arc</title>
+    <link rel="icon" type="image/jpeg" href="/ink and arc .jpeg">
+    <link rel="stylesheet" href="/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="/components.js" defer></script>
+</head>
+
+<body class="light-theme">
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <academy-header></academy-header>
+
+    <main class="onboarding-page">
+        <section class="onboarding-container">
+            <div class="onboarding-card liquid-glass" data-aos="zoom-in">
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress"></div>
+                </div>
+
+                <form id="onboarding-form">
+                    <!-- Step 1: Basics -->
+                    <div class="form-step active" id="step-1">
+                        <h2>Cohort One Application</h2>
+                        <p class="step-desc">Unlock your potential as a storyteller.</p>
+
+                        <div class="input-group">
+                            <label>Name *</label>
+                            <input type="text" name="name" required placeholder="Your full name">
+                        </div>
+                        <div class="input-group">
+                            <label>Email *</label>
+                            <input type="email" name="email" required placeholder="sayakmoulic@gmail.com">
+                        </div>
+                        <div class="input-group">
+                            <label>WhatsApp Number *</label>
+                            <input type="tel" name="whatsapp" required placeholder="10-digit number" minlength="10"
+                                maxlength="10">
+                        </div>
+
+                        <div class="form-nav">
+                            <button type="button" class="btn-primary-gold next-btn">Continue</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Experience -->
+                    <div class="form-step" id="step-2">
+                        <h2>Your Writing Experience</h2>
+
+                        <div class="input-group">
+                            <label>Educational Qualifications</label>
+                            <select name="grade">
+                                <option value="">Select your grade</option>
+                                <option value="grade-8">Grade 8</option>
+                                <option value="grade-9">Grade 9</option>
+                                <option value="grade-10">Grade 10</option>
+                                <option value="grade-11">Grade 11</option>
+                                <option value="grade-12">Grade 12</option>
+                                <option value="college">College / University</option>
+                            </select>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Have you ever tried writing a book? *</label>
+                            <div class="radio-group">
+                                <label><input type="radio" name="tried_writing" value="yes" required> Yes</label>
+                                <label><input type="radio" name="tried_writing" value="no"> No</label>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label>What’s your favourite genre? *</label>
+                            <select name="genre" required>
+                                <option value="">Select Genre</option>
+                                <option value="Fiction">Fiction</option>
+                                <option value="Non-Fiction">Non-Fiction</option>
+                                <option value="Fantasy">Fantasy</option>
+                                <option value="Thriller">Thriller</option>
+                                <option value="Mystery">Mystery</option>
+                                <option value="Poetry">Poetry</option>
+                                <option value="Romance">Romance</option>
+                                <option value="Science Fiction">Science Fiction</option>
+                            </select>
+                        </div>
+
+                        <div class="form-nav">
+                            <button type="button" class="btn-login prev-btn">Back</button>
+                            <button type="button" class="btn-primary-gold next-btn">Almost there</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Motivation -->
+                    <div class="form-step" id="step-3">
+                        <h2>Motivation & Vision</h2>
+
+                        <div class="input-group">
+                            <label>What drives you to be an author? (20-50 words) *</label>
+                            <textarea name="motivation" required placeholder="Tell us your story..."></textarea>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Are you interested in meeting real authors? *</label>
+                            <div class="radio-group">
+                                <label><input type="radio" name="meet_authors" value="yes" required> Yes</label>
+                                <label><input type="radio" name="meet_authors" value="no"> No</label>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label>What are you most looking forward to? *</label>
+                            <select name="looking_forward" required>
+                                <option value="">Select an option</option>
+                                <option value="connecting">Meeting and connecting with real authors</option>
+                                <option value="feedback">Getting feedback on my work</option>
+                                <option value="peers">Meeting other young writers</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-nav">
+                            <button type="button" class="btn-login prev-btn">Back</button>
+                            <button type="submit" id="submit-application" class="btn-primary-gold">Submit
+                                Application</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Success -->
+                    <div class="form-step" id="step-success">
+                        <div class="success-content">
+                            <div class="success-icon"><i data-lucide="check-circle"></i></div>
+                            <h2>Application Received!</h2>
+                            <p>Thanks for taking the first step. Our team will review your application and get back to
+                                you shortly.</p>
+
+                            <div class="founder-cta-fixed liquid-glass">
+                                <p>Super excited to start? Connect with our founder immediately.</p>
+                                <a href="https://wa.me/919334954448" target="_blank" class="btn-chat-whatsapp">
+                                    <i data-lucide="message-circle"></i> Chat with Kaashvi
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <academy-footer></academy-footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="/script.js"></script>
+    <script>
+        AOS.init({ once: true });
+
+        // Supabase Configuration
+        const SUPABASE_URL = 'https://yjocgelojlzrnnsotvgj.supabase.co';
+        const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inlqb2NnZWxvamx6cm5uc290dmdqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzYxNTQ1NjYsImV4cCI6MjA5MTczMDU2Nn0.OkJpTyweZAqWwGF3mNGqAHgiPgP0K77udiccPvzKVGw';
+        const db = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+        // Progressive Form Logic
+        const form = document.getElementById('onboarding-form');
+        const steps = Array.from(document.querySelectorAll('.form-step'));
+        const nextBtns = document.querySelectorAll('.next-btn');
+        const prevBtns = document.querySelectorAll('.prev-btn');
+        const progress = document.getElementById('progress');
+
+        let currentStep = 0;
+
+        function updateProgress() {
+            const percent = ((currentStep) / (steps.length - 2)) * 100;
+            progress.style.width = percent + '%';
+        }
+
+        nextBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const inputs = steps[currentStep].querySelectorAll('input[required], textarea[required], select[required]');
+                let valid = true;
+                inputs.forEach(input => {
+                    if (!input.checkValidity()) {
+                        input.reportValidity();
+                        valid = false;
+                    }
+                });
+
+                if (valid) {
+                    steps[currentStep].classList.remove('active');
+                    currentStep++;
+                    steps[currentStep].classList.add('active');
+                    updateProgress();
+                }
+            });
+        });
+
+        prevBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                steps[currentStep].classList.remove('active');
+                currentStep--;
+                steps[currentStep].classList.add('active');
+                updateProgress();
+            });
+        });
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const submitBtn = document.getElementById('submit-application');
+            submitBtn.innerText = 'Submitting...';
+            submitBtn.disabled = true;
+
+            const formData = new FormData(form);
+            const data = Object.fromEntries(formData.entries());
+
+            try {
+                const { error } = await db.from('applications').insert([data]);
+                if (error) throw error;
+
+                steps[currentStep].classList.remove('active');
+                currentStep = steps.length - 1;
+                steps[currentStep].classList.add('active');
+                progress.parentElement.style.display = 'none';
+            } catch (err) {
+                alert('Submission failed: ' + err.message);
+                submitBtn.innerText = 'Submit Application';
+                submitBtn.disabled = false;
+            }
+        });
+    </script>
+</body>
+
+</html>
