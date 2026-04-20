@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Video Control
     const heroVideo = document.getElementById('hero-video');
     if (heroVideo) {
-        heroVideo.playbackRate = 0.5; // Slow down the video
+        heroVideo.playbackRate = 0.3; // Slow down the video
     }
 
     document.addEventListener('mousemove', (e) => {

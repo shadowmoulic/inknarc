@@ -15,7 +15,6 @@ class AcademyHeader extends HTMLElement {
                     <a href="/about" class="nav-link">About</a>
                 </div>
                 <div class="nav-actions">
-                    <button class="btn-login">Log In</button>
                     <a href="/onboarding" class="btn-enroll liquid-glass">Enroll Now</a>
                     <button class="mobile-toggle"><i data-lucide="menu"></i></button>
                 </div>
