@@ -126,7 +126,7 @@ body:before {
 
 /* Liquid Glass Utility */
 .liquid-glass {
-    background: var(--glass-white);
+    background: white;
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     border: 1px solid var(--glass-border);

@@ -1,0 +1,18 @@
+# Ink 'n' Arc Academy
+
+Ink 'n' Arc is a premium, student-built Creative Writing Academy designed to make authorship accessible to young voices. We provide structured mentorship, guest lectures from real authors, and a clear cohort-based pathway from first draft to published book.
+
+## Core Values
+- Built by students, for students.
+- Nurtures the next generation of great authors.
+- Focuses on the "Architecture of Authorship".
+
+## Founders
+- Rajveer Ranjan (CEO)
+- Kaashvi Bhartiya (CMO)
+
+## Pages
+- Home: https://inknarc.com/
+- About: https://inknarc.com/about/
+- Admission: https://inknarc.com/onboarding/
+- Legal: privacy, terms
