@@ -200,7 +200,7 @@
 
         async function loadApplications() {
             const { data, error } = await db
-                .from('applications')
+                .from('inknarc')
                 .select('*')
                 .order('created_at', { ascending: false });
 
@@ -242,7 +242,7 @@
         }
 
         async function updateStatus(id, newStatus) {
-            const { error } = await db.from('applications').update({ status: newStatus }).eq('id', id);
+            const { error } = await db.from('inknarc').update({ status: newStatus }).eq('id', id);
             if (!error) loadApplications();
         }
     </script>

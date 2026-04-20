@@ -220,7 +220,7 @@
             const data = Object.fromEntries(formData.entries());
 
             try {
-                const { error } = await db.from('applications').insert([data]);
+                const { error } = await db.from('inknarc').insert([data]);
                 if (error) throw error;
 
                 steps[currentStep].classList.remove('active');
