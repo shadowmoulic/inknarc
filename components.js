@@ -52,15 +52,17 @@ class AcademyFooter extends HTMLElement {
                     </div>
                     <div class="footer-links-group">
                         <div class="f-col">
-                            <h5>Explore</h5>
-                            <a href="/about">About Us</a>
-                            <a href="/onboarding">Join Cohort</a>
-                            <a href="/#lectures">Founders</a>
+                            <h5>Programmes</h5>
+                            <a href="/mentorship">1-on-1 Mentorship</a>
+                            <a href="/cohort">Author Cohort</a>
+                            <a href="/lectures">Guest Lectures</a>
+                            <a href="/authors">Author Collaboration</a>
                         </div>
                         <div class="f-col">
-                            <h5>Legal</h5>
-                            <a href="/privacy">Privacy Policy</a>
-                            <a href="/terms">Terms & Conditions</a>
+                            <h5>Academy</h5>
+                            <a href="/about">About Founders</a>
+                            <a href="/onboarding">Apply Now</a>
+                            <a href="/terms">Terms of Service</a>
                         </div>
                     </div>
                 </div>

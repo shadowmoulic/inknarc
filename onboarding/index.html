@@ -39,6 +39,7 @@
                 </div>
 
                 <form id="onboarding-form">
+                    <input type="hidden" name="interest" id="interest-field" value="General">
                     <!-- Step 1: Basics -->
                     <div class="form-step active" id="step-1">
                         <h2>Cohort One Application</h2>
@@ -185,6 +186,16 @@
         const progress = document.getElementById('progress');
 
         let currentStep = 0;
+
+        // Auto-populate interest from URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const program = urlParams.get('program');
+        if (program) {
+            document.getElementById('interest-field').value = program;
+            // Optionally update the subtitle to personalize
+            const subtitle = document.querySelector('.step-desc');
+            if (subtitle) subtitle.innerText = `Specifically applying for ${program.replace('-', ' ')}`;
+        }
 
         function updateProgress() {
             const percent = ((currentStep) / (steps.length - 2)) * 100;

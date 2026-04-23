@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guest Lectures | Ink 'n' Arc</title>
+    <meta name="description" content="Learn from real authors through our exclusive guest lecture series.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="icon" type="image/jpeg" href="/ink and arc .jpeg">
+    <link rel="stylesheet" href="/style.css">
+    <script src="/components.js" defer></script>
+</head>
+
+<body class="light-theme">
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <academy-header></academy-header>
+
+    <main class="vision-section">
+        <div class="container">
+            <div class="vision-content" data-aos="fade-up">
+                <h2 class="section-tag">Programmes</h2>
+                <h1 class="display-title">Guest Lectures</h1>
+                <p class="lead-text">Face-to-face sessions with established authors, editors, and industry leaders. Get
+                    a behind-the-scenes look at the professional writing world.</p>
+
+                <div class="programme-grid" style="grid-template-columns: repeat(2, 1fr); text-align: left;">
+                    <div class="prog-card liquid-glass">
+                        <div class="card-icon"><i data-lucide="book"></i></div>
+                        <h4>The Author's Journey</h4>
+                        <p>Real stories of how best-selling authors started, struggled, and eventually succeeded.</p>
+                    </div>
+                    <div class="prog-card liquid-glass">
+                        <div class="card-icon"><i data-lucide="edit-3"></i></div>
+                        <h4>The Editor's Desk</h4>
+                        <p>Insights from professional editors on what makes a manuscript stand out in a pile of
+                            thousands.</p>
+                    </div>
+                    <div class="prog-card liquid-glass">
+                        <div class="card-icon"><i data-lucide="trending-up"></i></div>
+                        <h4>Publishing Trends</h4>
+                        <p>Stay ahead with talks on the evolving landscape of traditional and self-publishing.</p>
+                    </div>
+                    <div class="prog-card liquid-glass">
+                        <div class="card-icon"><i data-lucide="zap"></i></div>
+                        <h4>Creative Blocks</h4>
+                        <p>Practical workshops on overcoming resistance and maintaining a consistent writing habit.</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 60px;">
+                    <a href="/onboarding" class="btn-primary-gold">Register for Next Lecture</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <academy-footer></academy-footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="/script.js"></script>
+    <script>AOS.init({ once: true });</script>
+</body>
+
+</html>
