@@ -240,6 +240,16 @@
             const formData = new FormData(form);
             const data = Object.fromEntries(formData.entries());
 
+            // interest column doesn't exist in Supabase schema.
+            // Prepend it to looking_forward so it shows up in the admin dashboard.
+            if (data.interest) {
+                data.looking_forward = `[Program: ${data.interest}] ${data.looking_forward || ''}`;
+                delete data.interest;
+            }
+
+            // Set default status to pending
+            data.status = 'pending';
+
             try {
                 const { error } = await db.from('inknarc').insert([data]);
                 if (error) throw error;
