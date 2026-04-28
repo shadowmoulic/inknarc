@@ -14,11 +14,8 @@ document.addEventListener('DOMContentLoaded', () => {
     let cursorX = 0, cursorY = 0;
     let blurX = 0, blurY = 0;
 
-    // Video Control
-    const heroVideo = document.getElementById('hero-video');
-    if (heroVideo) {
-        heroVideo.playbackRate = 0.4; // Slow down the video
-    }
+    // Aura Parallax
+    const auras = document.querySelectorAll('.aura');
 
     document.addEventListener('mousemove', (e) => {
         mouseX = e.clientX;
@@ -44,18 +41,20 @@ document.addEventListener('DOMContentLoaded', () => {
             cursorBlur.style.top = `${blurY}px`;
         }
 
-        // Parallax Effect on Hero
+        // Parallax Effect on Hero Title
         if (heroTitle) {
-            const moveX = (mouseX - window.innerWidth / 2) * 0.01;
-            const moveY = (mouseY - window.innerHeight / 2) * 0.01;
+            const moveX = (mouseX - window.innerWidth / 2) * 0.015;
+            const moveY = (mouseY - window.innerHeight / 2) * 0.015;
             heroTitle.style.transform = `translate(${moveX}px, ${moveY}px)`;
         }
 
-        if (heroImg) {
-            const moveX = (mouseX - window.innerWidth / 2) * 0.005;
-            const moveY = (mouseY - window.innerHeight / 2) * 0.005;
-            heroImg.style.transform = `scale(1.05) translate(${moveX}px, ${moveY}px)`;
-        }
+        // Parallax Effect on Auras
+        auras.forEach((aura, index) => {
+            const speed = (index + 1) * 0.02;
+            const mX = (mouseX - window.innerWidth / 2) * speed;
+            const mY = (mouseY - window.innerHeight / 2) * speed;
+            aura.style.transform = `translate(${mX}px, ${mY}px)`;
+        });
 
         requestAnimationFrame(animate);
     };

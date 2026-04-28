@@ -52,11 +52,11 @@
     <div class="main-container">
         <!-- Centered Hero Section -->
         <main class="hero centered-hero">
-            <div class="video-bg-wrapper">
-                <video autoplay muted loop playsinline id="hero-video" class="video-bg">
-                    <source src="/ink n arc background.mp4" type="video/mp4">
-                </video>
-                <div class="video-white-overlay"></div>
+            <div class="hero-background-canvas">
+                <div class="aura aura-1"></div>
+                <div class="aura aura-2"></div>
+                <div class="aura aura-3"></div>
+                <div class="noise-overlay"></div>
             </div>
 
             <div class="hero-content-centered with-margin-top" data-aos="zoom-out" data-aos-duration="1500">
@@ -135,51 +135,94 @@
 
         <!-- Quotes Section -->
         <section class="quotes-section">
-            <div class="container">
-                <div class="quotes-scroll-area">
-                    <div class="quote-card-light" data-aos="zoom-in">
+            <div class="quotes-background">
+                <div class="quotes-aura q-aura-1 aura"></div>
+                <div class="quotes-aura q-aura-2 aura"></div>
+            </div>
+            <div class="quotes-scroll-area">
+                <div class="quotes-track">
+                    <!-- First Set -->
+                    <div class="quote-card-light">
                         <p class="q-content">“Ink is the architecture of memory; build your cathedrals carefully.”</p>
                         <span class="q-source">— Cyrus Finch</span>
                     </div>
-                    <div class="quote-card-light" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="quote-card-light">
                         <p class="q-content">“Silence is a writer's canvas; every word must earn its right to exist.”
                         </p>
                         <span class="q-source">— L.M. Sterling</span>
                     </div>
-                    <div class="quote-card-light" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="quote-card-light">
                         <p class="q-content">“A story is a letter that the author writes to himself, to find out who he
                             is.”</p>
                         <span class="q-source">— Arthur Quiller-Couch</span>
                     </div>
-                    <div class="quote-card-light" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="quote-card-light">
                         <p class="q-content">“The first draft is just you telling yourself the story.”</p>
                         <span class="q-source">— Terry Pratchett</span>
                     </div>
-                    <div class="quote-card-light" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="quote-card-light">
                         <p class="q-content">“Write while the heat is in you. The writer who postpones recording his
                             thoughts uses an iron which has cooled.”</p>
                         <span class="q-source">— Henry David Thoreau</span>
                     </div>
-                    <div class="quote-card-light" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="quote-card-light">
                         <p class="q-content">“You can always edit a bad page. You can’t edit a blank page.”</p>
                         <span class="q-source">— Jodi Picoult</span>
                     </div>
-                    <div class="quote-card-light" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="quote-card-light">
                         <p class="q-content">“The role of a writer is not to say what we all can say, but what we are
                             unable to say.”</p>
                         <span class="q-source">— Anaïs Nin</span>
                     </div>
-                    <div class="quote-card-light" data-aos="zoom-in" data-aos-delay="700">
+                    <div class="quote-card-light">
                         <p class="q-content">“We write to taste life twice, in the moment and in retrospection.”</p>
                         <span class="q-source">— Anaïs Nin</span>
                     </div>
-                    <div class="quote-card-light" data-aos="zoom-in" data-aos-delay="800">
+                    <div class="quote-card-light">
                         <p class="q-content">“A writer is a world-trapped-in-a-person.”</p>
                         <span class="q-source">— Victor Hugo</span>
                     </div>
-                    <div class="quote-card-light" data-aos="zoom-in" data-aos-delay="900">
-                        <p class="q-content">“Your intuition knows what to write, so get out of the way.”</p>
-                        <span class="q-source">— Ray Bradbury</span>
+
+                    <!-- Second Set -->
+                    <div class="quote-card-light">
+                        <p class="q-content">“Ink is the architecture of memory; build your cathedrals carefully.”</p>
+                        <span class="q-source">— Cyrus Finch</span>
+                    </div>
+                    <div class="quote-card-light">
+                        <p class="q-content">“Silence is a writer's canvas; every word must earn its right to exist.”
+                        </p>
+                        <span class="q-source">— L.M. Sterling</span>
+                    </div>
+                    <div class="quote-card-light">
+                        <p class="q-content">“A story is a letter that the author writes to himself, to find out who he
+                            is.”</p>
+                        <span class="q-source">— Arthur Quiller-Couch</span>
+                    </div>
+                    <div class="quote-card-light">
+                        <p class="q-content">“The first draft is just you telling yourself the story.”</p>
+                        <span class="q-source">— Terry Pratchett</span>
+                    </div>
+                    <div class="quote-card-light">
+                        <p class="q-content">“Write while the heat is in you. The writer who postpones recording his
+                            thoughts uses an iron which has cooled.”</p>
+                        <span class="q-source">— Henry David Thoreau</span>
+                    </div>
+                    <div class="quote-card-light">
+                        <p class="q-content">“You can always edit a bad page. You can’t edit a blank page.”</p>
+                        <span class="q-source">— Jodi Picoult</span>
+                    </div>
+                    <div class="quote-card-light">
+                        <p class="q-content">“The role of a writer is not to say what we all can say, but what we are
+                            unable to say.”</p>
+                        <span class="q-source">— Anaïs Nin</span>
+                    </div>
+                    <div class="quote-card-light">
+                        <p class="q-content">“We write to taste life twice, in the moment and in retrospection.”</p>
+                        <span class="q-source">— Anaïs Nin</span>
+                    </div>
+                    <div class="quote-card-light">
+                        <p class="q-content">“A writer is a world-trapped-in-a-person.”</p>
+                        <span class="q-source">— Victor Hugo</span>
                     </div>
                 </div>
             </div>
