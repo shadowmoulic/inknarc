@@ -128,5 +128,14 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    console.log('Ink \'n\' Arc | Luxury Light Experience Initialized');
+    console.log('AfterPlot | Luxury Light Experience Initialized');
 });
+
+
+
+
+
+
+
+
+

@@ -5,8 +5,8 @@ class AcademyHeader extends HTMLElement {
             <div class="nav-content liquid-glass">
                 <div class="brand">
                     <a href="/" style="display: flex; align-items: center; text-decoration: none; color: inherit;">
-                        <img src="/ink and arc .jpeg" alt="Ink n Arc Logo" class="nav-logo">
-                        <span>Ink n Arc</span>
+                        <img src="/logo.png" alt="AfterPlot Logo" class="nav-logo">
+                        <span>AfterPlot</span>
                     </a>
                 </div>
                 <div class="nav-links">
@@ -43,7 +43,7 @@ class AcademyFooter extends HTMLElement {
             <div class="container">
                 <div class="footer-grid">
                     <div class="footer-brand">
-                        <div class="brand">Ink n Arc</div>
+                        <div class="brand">AfterPlot</div>
                         <p>The premier writing academy for young authors. Built by students, for students.</p>
                         <div class="social-links" style="margin-top: 24px; display: flex; gap: 16px;">
                             <a href="#" class="social-pill">Instagram</a>
@@ -67,7 +67,7 @@ class AcademyFooter extends HTMLElement {
                     </div>
                 </div>
                 <div class="footer-bottom">
-                    <p>&copy; 2026 Ink n Arc. All Rights Reserved. Crafted with Ink and Ambition.</p>
+                    <p>&copy; 2026 AfterPlot. All Rights Reserved. Crafted with Plot and Ambition.</p>
                 </div>
             </div>
         </footer>
@@ -77,3 +77,12 @@ class AcademyFooter extends HTMLElement {
 
 customElements.define('academy-header', AcademyHeader);
 customElements.define('academy-footer', AcademyFooter);
+
+
+
+
+
+
+
+
+

@@ -3,4 +3,11 @@ Allow: /
 Disallow: /admin/
 Disallow: /admin
 
-Sitemap: https://inknarc.com/sitemap.xml
+Sitemap: https://afterplot.com/sitemap.xml
+
+
+
+
+
+
+

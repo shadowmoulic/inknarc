@@ -1,6 +1,6 @@
-# Ink 'n' Arc Academy
+# AfterPlot Academy
 
-Ink 'n' Arc is a premium, student-built Creative Writing Academy designed to make authorship accessible to young voices. We provide structured mentorship, guest lectures from real authors, and a clear cohort-based pathway from first draft to published book.
+AfterPlot is a premium, student-built Creative Writing Academy designed to make authorship accessible to young voices. We provide structured mentorship, guest lectures from real authors, and a clear cohort-based pathway from first draft to published book.
 
 ## Core Values
 - Built by students, for students.
@@ -12,7 +12,14 @@ Ink 'n' Arc is a premium, student-built Creative Writing Academy designed to mak
 - Kaashvi Bhartiya (CMO)
 
 ## Pages
-- Home: https://inknarc.com/
-- About: https://inknarc.com/about/
-- Admission: https://inknarc.com/onboarding/
+- Home: https://afterplot.com/
+- About: https://afterplot.com/about/
+- Admission: https://afterplot.com/onboarding/
 - Legal: privacy, terms
+
+
+
+
+
+
+

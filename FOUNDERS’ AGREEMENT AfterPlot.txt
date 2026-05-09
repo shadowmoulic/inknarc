@@ -1,0 +1,140 @@
+FOUNDERS’ AGREEMENT
+INK ‘n’ ARC
+This Founders’ Agreement (“Agreement”) is entered into on 29th April 2026, by and among:
+* Kaashvi Bhartiya  (CEO) — 39% Equity
+* Rushda Fatima  (CMO) — 23% Equity
+* Rajveer Ranjan  (COO) — 23% Equity
+* Sayak Moulic (SYAK)  (CTO) — 15% Equity
+Collectively referred to as “Founders.”
+
+
+1. Company Overview
+AfterPlot is a platform designed to connect emerging writers with established writers through structured cohorts, mentorship, and publishing opportunities.
+
+
+2. Equity Structure
+2.1 Total Equity Split
+* Kaashvi Bhartiya — 39%
+* Rushda Fatima — 23%
+* Rajveer Ranjan — 23%
+* Sayak Moulic — 15%
+Total: 100%
+
+
+3. Vesting (Locked vs Unlocked Equity)
+3.1 Vesting Terms
+* Cliff Period: 12 months
+* Total Vesting Duration: 4 years
+* Vesting Frequency: Monthly after cliff
+3.2 Locked Equity
+* 100% of equity is initially locked
+* No founder owns fully vested shares until vesting conditions are met
+3.3 Unlocking Mechanism
+* After 12 months ? 25% equity unlocks
+* Remaining 75% unlocks monthly over next 36 months
+3.4 Early Exit Clause
+* If a founder leaves before 12 months ? 0% equity retained
+* If leaving after cliff ? only vested portion retained
+* Unvested equity returns to the company pool
+
+
+4. Roles & Responsibilities
+Kaashvi Bhartiya (CEO)
+* Vision, strategy, partnerships
+* Final decision authority (subject to voting rules below)
+Rushda Fatima (CMO)
+* Marketing, growth, brand
+* Audience acquisition & distribution
+Rajveer Ranjan (COO)
+* Operations, cohort execution
+* Systems, processes, and delivery
+Sayak Moulic (CTO)
+* Tech development, platform
+* Product infrastructure
+
+
+5. Decision-Making & Voting Rights
+5.1 Standard Decisions
+* Require a simple majority (>50%)
+5.2 Major Decisions (Supermajority Required – 75%)
+Includes:
+* Equity changes/dilution
+* Fundraising
+* Selling the company
+* Adding/removing founders
+* Large financial commitments
+5.3 CEO Tie-Breaker
+* In case of deadlock ? CEO (Kaashvi) has tie-breaking authority
+
+
+6. Founder Commitments
+Each founder agrees to:
+* Work actively on the company
+* Not engage in competing businesses
+* Act in the best interest of AfterPlot
+
+
+7. Intellectual Property (IP)
+* All work created by founders belongs to AfterPlot
+* No individual ownership of company assets
+
+
+8. Founder Removal
+A founder can be removed if:
+* Gross misconduct
+* Non-performance
+* Breach of agreement
+Requires:
+* 75% voting approval (excluding the founder in question)
+
+
+9. Confidentiality
+All founders agree to:
+* Keep company information confidential
+* Not disclose internal operations, strategy, or data
+
+
+10. Exit & Buyback Clause
+* Company retains right to buy back shares of exiting founders
+* Buyback price = Fair Market Value or pre-agreed formula
+
+
+11. Dispute Resolution
+* First: Internal discussion
+* If unresolved: Mediation
+* Final: Arbitration under Indian law
+
+
+12. Amendments
+Any changes to this agreement require:
+* At least 75% founder approval
+
+
+13. Governing Law
+This Agreement is governed by the laws of India.
+
+
+Signatures
+All founders agree to the terms:
+
+
+__________________ 
+(Kaashvi Bhartiya)
+
+
+__________________ 
+(Rushda Fatima)
+
+
+__________________ 
+(Rajveer Ranjan)
+
+
+__________________ 
+(Sayak Moulic)
+
+
+
+
+
+
